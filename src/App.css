@@ -1,0 +1,96 @@
+/* App.css — minimal overrides; main styles are in index.css */
+
+.header-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* Dark mode is the default look in index.css — these are no-ops kept for class compatibility */
+.dark-mode .header {
+  background: var(--glass-bg);
+}
+
+.dark-mode .card,
+.dark-mode .chart-container,
+.dark-mode .transactions-section,
+.dark-mode .insights-section,
+.dark-mode .modal-content {
+  background: var(--bg-card);
+  border-color: var(--glass-border);
+}
+
+.dark-mode .card-value,
+.dark-mode .section-title,
+.dark-mode .chart-header,
+.dark-mode .modal-title {
+  color: var(--text-primary);
+}
+
+.dark-mode .card-title {
+  color: var(--text-muted);
+}
+
+.dark-mode th {
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--text-muted);
+}
+
+.dark-mode td {
+  border-bottom-color: var(--border);
+  color: var(--text-secondary);
+}
+
+.dark-mode tr:hover {
+  background: var(--bg-hover);
+}
+
+.dark-mode .filter-input,
+.dark-mode .filter-select,
+.dark-mode .form-input,
+.dark-mode .form-select {
+  background: rgba(255, 255, 255, 0.04);
+  border-color: var(--glass-border);
+  color: var(--text-primary);
+}
+
+.dark-mode .filter-input:focus,
+.dark-mode .filter-select:focus,
+.dark-mode .form-input:focus,
+.dark-mode .form-select:focus {
+  border-color: var(--accent-primary);
+}
+
+.dark-mode .btn-secondary {
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--text-primary);
+  border-color: var(--glass-border);
+}
+
+.dark-mode .btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.dark-mode .insight-card {
+  background: rgba(255, 255, 255, 0.03);
+  border-left-color: var(--accent-primary);
+}
+
+.dark-mode .empty-state {
+  color: var(--text-muted);
+}
+
+.dark-mode .modal {
+  background: rgba(0, 0, 0, 0.7);
+}
+
+.dark-mode .close-btn {
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--text-secondary);
+}
+
+.dark-mode .close-btn:hover {
+  background: rgba(248, 113, 113, 0.15);
+  color: var(--accent-danger);
+}
